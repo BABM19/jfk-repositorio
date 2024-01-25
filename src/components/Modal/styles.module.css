@@ -1,0 +1,174 @@
+.modal {
+  box-sizing: border-box;
+  position: fixed;
+  padding: 40px;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100vh;
+  background: #9f9f9f70;
+  background: #2c3e5070;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  visibility: hidden;
+  opacity: 0;
+  transition: 0.2s;
+  transition-delay: 0.15s;
+  backdrop-filter: blur(5px);
+  z-index: 100;
+}
+.modal-active {
+  visibility: visible;
+  opacity: 1;
+}
+
+.modal__content {
+  width: 100%;
+  max-width: 900px;
+  height: 100%;
+  max-height: 550px;
+  background: #ffffff;
+  border-radius: 20px;
+  overflow: hidden;
+  display: grid;
+  grid-template-columns: 4fr 5fr;
+  grid-template-rows: 1fr;
+  position: relative;
+  transition: 0.25s;
+  box-shadow: rgba(50, 50, 93, 0.25) 0px 13px 27px -5px,
+    rgba(0, 0, 0, 0.3) 0px 8px 16px -8px;
+}
+
+.modal__contentFull {
+  transition: 0.5s;
+  display: flex;
+}
+
+.modal__teacherImage {
+  background: #e04c4c99;
+}
+
+.modal__user {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 100px;
+  padding: 50px;
+  width: 100%;
+  height: 100%;
+  box-sizing: border-box;
+}
+
+.modal__teacherImage img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: drop-shadow(4px 6px 12px #3f3f3f50);
+}
+
+.modal__teacherInfo {
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 20px;
+}
+
+.modal__text {
+  font-family: Rubik;
+  font-size: 20px;
+  color: #3f3f3f;
+}
+
+.modal__back {
+  position: absolute;
+  left: 10px;
+  top: 10px;
+  font-family: Rubik;
+  font-weight: bold;
+  background: #ffffff;
+  color: #ff5555;
+  width: 35px;
+  height: 35px;
+  aspect-ratio: 1 / 1;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  cursor: pointer;
+  font-size: 20px;
+  border: 3px solid #ff7777;
+}
+.modal__back:hover {
+  background: #ffffffdd;
+  border: 4px solid #ff7777;
+}
+.modal__close {
+  position: absolute;
+  right: 10px;
+  top: 10px;
+  font-family: Rubik;
+  font-weight: bold;
+  background: #ff7777;
+  color: #ffffff;
+  width: 35px;
+  height: 35px;
+  aspect-ratio: 1 / 1;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  cursor: pointer;
+  font-size: 20px;
+  border: none;
+}
+.modal__close:hover {
+  background: #ff5555;
+}
+
+.modal__alterContent {
+  width: 100%;
+  height: 100%;
+  padding: 20px;
+  display: flex;
+  position: relative;
+  box-sizing: border-box;
+}
+
+.modal__alterImageCont {
+  width: 100%;
+  height: 100%;
+  box-sizing: border-box;
+  overflow: hidden;
+  border-radius: 10px;
+  background: #efefef;
+  border: 5px solid #efefef;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: 0.25s;
+}
+
+.modal__alterVideo {
+  width: 100%;
+  height: 100%;
+  margin: 0 auto;
+}
+
+.modal__alterImage {
+  width: 100%;
+  height: 100%;
+  border-radius: 10px;
+  object-fit: contain;
+  filter: drop-shadow(4px 6px 12px #3f3f3f50);
+  cursor: url("https://cdn-icons-png.flaticon.com/512/63/63454.png");
+}
+
+@media (max-width: 650px) {
+  .modal__content {
+    grid-template-rows: 1fr 4fr;
+  }
+}

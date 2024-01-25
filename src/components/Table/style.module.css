@@ -1,0 +1,28 @@
+.table {
+  width: 100%;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 4px;
+  font-family: Rubik;
+  margin-top: 50px;
+}
+
+.table__headers {
+  padding: 5px 15px;
+  background: #ff6666;
+  color: white;
+  border-radius: 10px 10px 0 0;
+  font-weight: bold;
+}
+
+.table__row {
+  background: #efefef;
+  padding: 5px;
+  color: #555555;
+  border: none;
+  cursor: pointer;
+}
+
+.table__row:hover {
+  color: #7777ff;
+}
