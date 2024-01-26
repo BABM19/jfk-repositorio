@@ -1,6 +1,7 @@
 import styles from "./styles.module.css";
 
-export const Header = () => {
+export const Header = (props) => {
+  const { onClick } = props;
   return (
     <div className={styles.header}>
       <div className={styles.header__content}>
@@ -9,6 +10,9 @@ export const Header = () => {
           Investigación en el aula I.E JFK
         </h1>
       </div>
+      <button onClick={onClick} className={styles.login}>
+        Ingresar
+      </button>
     </div>
   );
 };

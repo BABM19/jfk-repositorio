@@ -26,7 +26,7 @@ export const Card = (props) => {
         />
       ) : (
         <div className={style.card__user}>
-          <i class="fa-solid fa-user"></i>
+          <i className="fa-solid fa-user"></i>
         </div>
       )}
       <p className={style.card__name}>{name}</p>

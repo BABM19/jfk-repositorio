@@ -5,7 +5,7 @@
   box-sizing: border-box;
   position: fixed;
   z-index: 10;
-  background: #FFCACAdd;
+  background: #ffcacadd;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -28,4 +28,20 @@
   font-size: 20px;
   font-family: "Rubik";
   color: #ff5555;
+}
+
+.login {
+  font-family: "Rubik";
+  font-size: 16px;
+  padding: 10px 15px;
+  position: absolute;
+  top: 10px;
+  right: 10px;
+
+  background: #ff5555;
+  color: #fefefe;
+  font-weight: 600;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
 }
