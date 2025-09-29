@@ -1,7 +1,7 @@
 import styles from "./styles.module.css";
 
 export const Header = (props) => {
-  const { onClick } = props;
+  const { onClick, sessionStatus} = props;
   return (
     <div className={styles.header}>
       <div className={styles.header__content}>
@@ -10,8 +10,14 @@ export const Header = (props) => {
           Investigación en el aula I.E JFK
         </h1>
       </div>
-      <button onClick={onClick} className={styles.login}>
-        Ingresar
+      <button
+        onClick={onClick}
+        className={styles.login}
+        style={
+          !sessionStatus ? { background: "#71aa81" } : { background: "#ff5555" }
+        }
+      >
+        {!sessionStatus ? "Ingresar" : "Cerrar sesión"}
       </button>
     </div>
   );

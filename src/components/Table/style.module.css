@@ -5,6 +5,18 @@
   gap: 4px;
   font-family: Rubik;
   margin-top: 50px;
+  position: relative;
+}
+
+.table__container {
+  width: 100%;
+  display: grid;
+  grid-template-columns: 1fr;
+  overflow-y: scroll;
+  height: 100%;
+  max-height: 200px;
+  gap: 4px;
+  font-family: Rubik;
 }
 
 .table__headers {
@@ -13,9 +25,34 @@
   color: white;
   border-radius: 10px 10px 0 0;
   font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.table__row_content {
+  background: #efefef;
+  display: flex;
+  gap: 10px;
+}
+
+.button_trash {
+  background: transparent;
+  border: none;
+  padding: 10px;
+  cursor: pointer;
+}
+
+.button_trash:hover i {
+  color: #ff5555;
+}
+
+.button_trash i {
+  font-size: 16px;
 }
 
 .table__row {
+  width: 100%;
   background: #efefef;
   padding: 5px;
   color: #555555;
@@ -23,6 +60,28 @@
   cursor: pointer;
 }
 
+.table__row2 {
+  background: #efefef;
+  padding: 5px;
+  color: #555555;
+  border: none;
+}
+
 .table__row:hover {
   color: #7777ff;
+}
+
+.table__plus {
+  color: white;
+  font-size: 23px;
+}
+.table__plus_button {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+}
+
+.table__plus:hover {
+  color: #ffffffbb;
+  cursor: pointer;
 }
